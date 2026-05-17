@@ -1,0 +1,85 @@
+body {
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    min-height: 100vh;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+.header-card {
+    background: linear-gradient(135deg, #2563eb, #7c3aed);
+    padding: 40px;
+    border-radius: 20px;
+}
+
+.custom-card {
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+    color: white;
+}
+
+.custom-input {
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: white;
+}
+
+.custom-input:focus {
+    background: rgba(255, 255, 255, 0.12);
+    color: white;
+    border-color: #3b82f6;
+    box-shadow: none;
+}
+
+.custom-input::placeholder {
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.custom-btn {
+    padding: 12px;
+    border-radius: 12px;
+    font-weight: bold;
+}
+
+.task-card {
+    background: rgba(255, 255, 255, 0.06);
+    border-radius: 16px;
+    padding: 20px;
+    margin-bottom: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    transition: 0.3s;
+}
+
+.task-card:hover {
+    transform: translateY(-3px);
+}
+
+.status-badge {
+    padding: 8px 14px;
+    border-radius: 999px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.pending {
+    background: #f59e0b;
+    color: black;
+}
+
+.in_progress {
+    background: #3b82f6;
+}
+
+.done {
+    background: #10b981;
+}
+
+select {
+    background: rgba(255,255,255,0.08) !important;
+    color: white !important;
+}
+
+option {
+    color: black;
+}

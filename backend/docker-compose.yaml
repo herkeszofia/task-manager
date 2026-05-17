@@ -1,0 +1,39 @@
+version: '3.9'
+
+services:
+
+  backend:
+    build: .
+    container_name: fastapi_backend
+
+    ports:
+      - "8000:8000"
+
+    environment:
+      - DATABASE_URL=mysql+pymysql://root:password@db/todo_app
+
+    depends_on:
+      - db
+
+    volumes:
+      - .:/app
+
+  db:
+    image: mysql:8
+
+    container_name: mysql_db
+
+    restart: always
+
+    environment:
+      MYSQL_ROOT_PASSWORD: password
+      MYSQL_DATABASE: todo_app
+
+    ports:
+      - "3306:3306"
+
+    volumes:
+      - mysql_data:/var/lib/mysql
+
+volumes:
+  mysql_data:
